@@ -151,7 +151,7 @@ let ST={m:{},seen:{},f:{units:[],part:"",lvl:"mix",type:"all"},role:"student"};
 try{const s=JSON.parse(localStorage.getItem("ob2-trainer")||"null");if(s)ST=Object.assign(ST,s)}catch(e){}
 function save(){ST.ts=Date.now();try{localStorage.setItem("ob2-trainer",JSON.stringify(ST))}catch(e){}cloudPush()}
 /* ===== Cloud sync: Supabase (same base & student code as Yulia's lessons) ===== */
-const SB_URL="https://zuegojpfhgigsvyrnymt.supabase.co",SB_KEY="sb_publishable__Xn8xRhne9Hp2ckaXu6xCQ_MOe52bng",CODE="__YULIA_CODE__",LKEY="GE Outcomes B2 Trainer",LOCALK=["role","voice","f"];
+const SB_URL="https://zuegojpfhgigsvyrnymt.supabase.co",SB_KEY="sb_publishable__Xn8xRhne9Hp2ckaXu6xCQ_MOe52bng",CODE="c8b15ac648034c2bb6e9fa5cf5200a8d",LKEY="GE Outcomes B2 Trainer",LOCALK=["role","voice","f"];
 let cloudT=null,cloudReady=false;
 function notify(title,body){ST.inbox=ST.inbox||[];ST.inbox.unshift({at:new Date().toISOString().slice(0,16).replace("T"," "),t:title,b:String(body).slice(0,400)});ST.inbox=ST.inbox.slice(0,30)}
 const rpc=(f,b)=>fetch(SB_URL+"/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:SB_KEY,"Content-Type":"application/json"},body:JSON.stringify(b)}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>t?JSON.parse(t):null);
