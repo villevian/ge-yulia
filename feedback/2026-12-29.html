@@ -47,16 +47,51 @@ summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[ope
 pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
 nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
 footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
-</style><style id="pinfix">/* level scale: "You" and "Goal" labels on separate rows, kept inside the scale */
+/* Outcomes B2 look on top of the feedback page styles */
+:root{--yellow:#F2B900;--yellow-dark:#D9A700;--yellow-soft:#FFF4CC;--ink:#1a1a1a;--muted:#6b6b6b;--line:#e8e8e8;--bg:#faf9f6;--success:#059669;--accent-blue:#2b4a7a;--listen-tint:#f3f6fb;--warmup-tint:#f0f7f4;--warmup-accent:#5a8a71}
+html,body{background:var(--bg)!important}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif!important;color:var(--ink)!important;font-size:15.5px!important}
+.wrap{max-width:1100px!important;padding:0 40px 50px!important}
+.crumb{max-width:1100px;margin:0 auto;padding:18px 40px 0;display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.crumb a{color:var(--muted);text-decoration:none}.crumb a:hover{color:var(--ink)}.crumb .sep{opacity:.5}.crumb .cur{color:var(--ink);font-weight:600}
+.lesson-head{max-width:1100px;margin:0 auto;padding:24px 40px 28px;display:grid;grid-template-columns:1fr minmax(260px,340px);gap:36px;align-items:end}
+.lesson-tag{display:inline-flex;align-items:center;gap:10px;margin-bottom:12px}
+.lesson-tag-num{background:var(--yellow);color:var(--ink);font-weight:800;padding:4px 10px;font-size:14px}
+.lesson-tag-section{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.lesson-title{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:0}
+.lesson-outcomes{background:#fff;border:1px solid var(--line);border-left:4px solid var(--yellow);padding:16px 18px;font-size:13.5px;line-height:1.55}
+.lesson-outcomes-label{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.lead-card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--ink);padding:18px 22px;font-size:15.5px;line-height:1.6;margin-top:4px}
+.card{background:#fff!important;border:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:26px 28px!important;margin-top:20px!important}
+.card h2{display:flex;align-items:baseline;gap:12px;font-size:13px!important;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:16px!important}
+.card h2::before{content:'';display:inline-block;width:10px;height:10px;background:var(--yellow);flex:none;transform:translateY(-1px)}
+.focus{background:#fffbe8!important;border:1px solid #f0d47a!important;border-left:4px solid var(--yellow)!important}
+.focus .fi{border-top:1px solid #f0d47a!important}.focus .fi span{color:#444!important}
+.muted{color:var(--muted)!important}
+.tag{border-radius:0!important;background:var(--yellow-soft)!important;color:var(--ink)!important}
+th{color:var(--muted)!important;border-bottom:2px solid var(--ink)!important}
+td{border-bottom:1px solid var(--line)!important}
+td.p{color:var(--ink)}td.bad{background:#fdecec!important;color:#b3261e!important}td.good{background:#ecfdf5!important;color:var(--success)!important}
+.ua{color:var(--muted)!important}
+details{border-radius:0!important;border:1px solid var(--line)!important;border-left:4px solid var(--accent-blue)!important}
+summary{color:var(--accent-blue)!important;font-weight:600!important}summary:after{color:var(--yellow-dark)!important}
+.tip{background:var(--yellow-soft)!important;border:1px solid #f0d47a;border-left:4px solid var(--yellow-dark);border-radius:0!important}
+.stat div{border-radius:0!important;background:#fafaf7!important;border:1px solid var(--line)}
+.hist div{background:#e8e8e8!important}.hist div.cur{background:var(--yellow)!important}
+.zone b{background:var(--ink)!important}
+.ok li::marker{color:var(--success)!important}
+nav.top{display:none!important}
+a{color:var(--accent-blue)}
+footer{color:var(--muted)!important;border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:860px){.crumb{padding:16px 20px 0}.lesson-head{grid-template-columns:1fr;gap:18px;padding:18px 20px 22px}.lesson-title{font-size:25px}.wrap{padding:0 16px 40px!important}.card{padding:20px 18px!important}}
+</style><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style id="pinfix">/* level scale: "You" and "Goal" labels on separate rows, kept inside the scale */
 .scale:has(> .pin){margin-top:66px}
 .pin{top:auto;bottom:6px;line-height:1.25;text-align:center;transform:translateX(calc(-50% + var(--dx,0px)))}
 .pin:after{transform:translateX(calc(-1 * var(--dx,0px)))}
 .pin.now{z-index:3}.pin.goal{z-index:2}.pin.goal:after{height:44px}
 .pin.now .pt{background:#fff;padding:1px 5px;border-radius:6px;box-shadow:0 0 0 2px #fff}
 .pin.wrap{white-space:normal}
-</style></head><body><div class="wrap">
-
-<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · 29 December 2026</div><h1>Habits: you caught every story, now let’s make the phrases yours</h1><p class="lead">You did the whole lesson from your phone with no electricity, and you still understood all eight speakers in the listening. You found the topic of each answer from small clues: headphones, the pool, the background. You also picked up new phrases fast: a minute after we met <i>glued to</i>, you said <i>I’m glued to my laptop</i>. Our next step is to use the habit phrases about your own life, not only recognise them.</p></header><div class="card focus"><h2>🎯 Our focus now</h2><p class="muted" style="margin:-4px 0 10px">What we practise in every lesson and every homework until it becomes automatic.</p><div class="fi"><b>1. Chunks, not single words</b><span>Say whole pieces the way native speakers do: <i>not as much as I’d like to, probably less than I think I do, I’m glued to my laptop, now and then</i>. Chunks come out faster than words you build one by one.</span></div><div class="fi"><b>2. Past for your past, every verb</b><span>When the story is finished, every verb goes into the past: <i>I realised that I spent too little time on it. First I did the tasks, then I went back to the vocabulary.</i></span></div><div class="fi"><b>3. English phrases, not Ukrainian ones in disguise</b><span>We <i>go to</i> matches (not <i>visit</i>), <i>have a great time</i> (not <i>pass</i>), there’s <i>no electricity</i> (not <i>no light</i>), and we’re <i>on</i> our phone.</span></div></div>
+</style></head><body><nav class="crumb"><a href="../index.html">My dashboard</a><span class="sep">›</span><a href="index.html">All feedback</a><span class="sep">›</span><span class="cur">29 December</span></nav><header class="lesson-head"><div><div class="lesson-tag"><span class="lesson-tag-num">1A</span><span class="lesson-tag-section">Lesson feedback · 29 December 2026</span></div><h1 class="lesson-title">Habits: you caught every story, now let’s make the phrases yours</h1></div><aside class="lesson-outcomes"><div class="lesson-outcomes-label">Next lesson</div>Tuesday 12 January, 9:00 (Kyiv time). Homework, holiday pack and Lexis drill are on your dashboard.</aside></header><div class="wrap"><div class="lead-card">You did the whole lesson from your phone with no electricity, and you still understood all eight speakers in the listening. You found the topic of each answer from small clues: headphones, the pool, the background. You also picked up new phrases fast: a minute after we met <i>glued to</i>, you said <i>I’m glued to my laptop</i>. Our next step is to use the habit phrases about your own life, not only recognise them.</div><div class="card focus"><h2>🎯 Our focus now</h2><p class="muted" style="margin:-4px 0 10px">What we practise in every lesson and every homework until it becomes automatic.</p><div class="fi"><b>1. Chunks, not single words</b><span>Say whole pieces the way native speakers do: <i>not as much as I’d like to, probably less than I think I do, I’m glued to my laptop, now and then</i>. Chunks come out faster than words you build one by one.</span></div><div class="fi"><b>2. Past for your past, every verb</b><span>When the story is finished, every verb goes into the past: <i>I realised that I spent too little time on it. First I did the tasks, then I went back to the vocabulary.</i></span></div><div class="fi"><b>3. English phrases, not Ukrainian ones in disguise</b><span>We <i>go to</i> matches (not <i>visit</i>), <i>have a great time</i> (not <i>pass</i>), there’s <i>no electricity</i> (not <i>no light</i>), and we’re <i>on</i> our phone.</span></div></div>
 
 <div class="card"><h2>Where you are now</h2>
 <div class="scale"><div class="fill" data-w="38" style="width:0"></div>

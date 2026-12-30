@@ -105,9 +105,19 @@ body{margin:0;background:var(--paper);padding:0 16px}
 #lx .score{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:500;font-size:clamp(48px,5vw + 24px,84px);line-height:1;margin:.25rem 0 .75rem}
 @media (max-width:520px){#lx .li{flex-wrap:wrap}#lx .li button{flex:1 1 100%}}
 </style>
-</head>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--paper:#faf9f6;--card:#fff;--ink:#1a1a1a;--ink2:#6b6b6b;--line:#e8e8e8;--hl:#FFE68C;--cob:#1a1a1a;--sel:#FFF4CC;--ok:#059669;--okbg:#ecfdf5;--no:#b3261e;--nobg:#fdecec}
+body{background:#faf9f6}
+#lx,#lx .disp{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif!important}
+#lx .disp{font-weight:800!important;letter-spacing:-.02em!important}
+#lx button{border-radius:0!important;border-bottom-width:1px!important}
+#lx button.pri,#lx button[aria-pressed="true"]{background:#F2B900!important;color:#1a1a1a!important;border-color:#F2B900!important}
+.crumb{max-width:780px;margin:0 auto;padding:18px 0 0;display:flex;align-items:center;gap:10px;font:12.5px 'Inter',sans-serif;color:#6b6b6b;flex-wrap:wrap}
+.crumb a{color:#6b6b6b;text-decoration:none}.crumb a:hover{color:#1a1a1a}.crumb .sep{opacity:.5}.crumb .cur{color:#1a1a1a;font-weight:600}
+footer{font-family:'Inter',sans-serif!important;color:#6b6b6b!important}
+</style></head>
 <body>
-<div style="max-width:780px;margin:0 auto;padding:14px 0 0"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font:600 15px system-ui,sans-serif;color:#1B2440;text-decoration:none">🏠 My dashboard</a></div><main id="lx"></main>
+<nav class="crumb"><a href="../index.html">My dashboard</a><span class="sep">›</span><a href="https://villevian.github.io/Outcomes-B2-3rd-edition/units/unit-01-entertainment/opener.html">Unit 1 · Entertainment</a><span class="sep">›</span><span class="cur">Lexis drill 1A</span></nav><main id="lx"></main>
 <footer style="max-width:780px;margin:0 auto;padding:0 0 2rem;font:12px/1.5 system-ui,sans-serif;color:#59617A">Vocabulary: Outcomes 3e Upper-Intermediate, Unit 1A, and our lesson on 29 December. Valentyna Hordiienko · Middle Learning Architect</footer>
 
 <!-- ================= ДАНІ =================
