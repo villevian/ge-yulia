@@ -153,18 +153,18 @@ I1("would","A","ph","would ('d)","phr","бувало (робила) — повт
 I1("into","A","ph","be into","phr","захоплюватися чимось","be interested in something, be a fan",["I'm really into psychology", "she's into photography", "he's into films"]),
 I1("bigfan","A","ph","be a big fan of","phr","бути великим фанатом","like something very much",["I'm a big fan of psychology", "a big fan of detective stories"]),
 I1("updown","A","ph","up and down","phr","туди-сюди","from one end to the other, again and again",["go up and down the pool", "pace up and down the room", "walk up and down the street", "look someone up and down"]),
-I1("goswimming","A","ph","go swimming","phr","ходити плавати (як заняття)","swim as an activity or hobby",["Do you go swimming much?", "go running", "go clubbing"]),
+I1("goswimming","A","ph","go swimming","phr","ходити плавати (як заняття)","swim as an activity or hobby",["Do you go swimming much?", "go swimming in the summer", "same pattern: go running, go clubbing"]),
 I1("goout","A","pv","go out","v","виходити (погуляти, розважитися)","leave home to enjoy yourself",["Do you go out much?", "go out at the weekends"]),
 I1("likemore","A","ph","not as much as I'd like to","phr","не так багато, як хотілося б","less than I want",["Do you read much? Not as much as I'd like to."]),
 I1("lessthink","A","ph","probably less than I think I do","phr","мабуть, менше, ніж мені здається","less than it seems to me",["I exercise less than I think I do"]),
 I1("moreshould","A","ph","more often than I should","phr","частіше, ніж варто","too often",["I check my phone more often than I should"]),
 I1("lessused","A","ph","less often than I used to","phr","рідше, ніж раніше","not as often as in the past",["I go to the cinema less often than I used to"]),
-I1("emphdo","A","ph","I do + verb","phr","я все ж таки (роблю)","do / does / did before a verb makes it stronger",["I do go now and then", "she does eat meat, but very rarely", "I did do my homework!"]),
+I1("emphdo","A","ph","do (for emphasis)","phr","я все ж таки (роблю)","do / does / did before a verb makes it stronger",["I do go now and then", "she does eat meat, but very rarely", "I did do my homework!"]),
 I1("fifthtime","A","ph","it's the fifth time I've been","phr","уп'яте (+ Present Perfect)","after it's the first / fifth time we use the Present Perfect",["It's the fifth time I've been to Lviv", "It's the first time I've seen this film"]),
-I1("spendtime","A","ph","spend the day + -ing","phr","провести день, (роблячи щось)","use time doing something",["we spent the whole day walking around", "I'm going to spend the whole day working"]),
+I1("spendtime","A","ph","spend the day doing","phr","провести день, (роблячи щось)","use time doing something",["we spent the whole day walking around", "I'm going to spend the whole day working"]),
 I1("crackup","A","pv","crack (someone) up","v","розсмішити до сліз","make someone laugh a lot",["it really cracked me up", "his jokes crack me up"]),
 I1("mixup","A","pv","mix up","v","переплутати","think one thing is another",["I mixed it up with another word", "mix up two words"]),
-I1("sensitive","A","ph","raise sensitive issues","phr","порушувати делікатні теми","start talking about difficult, painful topics",["the film raises a lot of sensitive issues", "deeply disturbing"]),
+I1("sensitive","A","ph","raise sensitive issues","phr","порушувати делікатні теми","start talking about difficult, painful topics",["the film raises a lot of sensitive issues", "raise a sensitive issue", "a deeply disturbing film that raises sensitive issues"]),
 I1("rubbish","A","w","rubbish","n","нісенітниця, мотлох","something of very low quality (informal)",["most of it's rubbish", "a load of rubbish"]),
 I1("mything","A","ph","not really my kind of thing","phr","не зовсім моє","something you don't enjoy much",["Swimming is not really my kind of thing"])
 ],
@@ -254,7 +254,7 @@ function ulabel(){const s=S.units.slice().sort((a,b)=>a-b);if(!s.length)return "
 /* Головна */
 const MAGS=[["Lexis","-40px","-24px","-12deg","-2deg"],["chunk","24px","-34px","9deg","1.5deg"],["by","-14px","28px","-8deg","-1deg"],["chunk","30px","18px","12deg","2deg"]];
 function home(){S.screen="home";
-app.innerHTML='<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Lexis, chunk by chunk</h1><div class="hero" aria-hidden="true">'+MAGS.map((m,i)=>'<span class="mag" style="--x:'+m[1]+';--y:'+m[2]+';--r:'+m[3]+';--rf:'+m[4]+';animation-delay:'+(i*90)+'ms">'+m[0]+'</span>').join("")+'</div><p class="sub">Words, collocations and phrases from Outcomes Upper-Intermediate. Pick your units and practise at your own pace.</p>'+
+app.innerHTML='<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Lexis, chunk by chunk</h1><div class="hero" aria-hidden="true">'+MAGS.map((m,i)=>'<span class="mag" style="--x:'+m[1]+';--y:'+m[2]+';--r:'+m[3]+';--rf:'+m[4]+';animation-delay:'+(i*90)+'ms">'+m[0]+'</span>').join("")+'</div><p class="sub">Words and chunks from Outcomes Upper-Intermediate Unit 1A and our lesson on 29 December. Practise at your own pace, ten minutes a day.</p>'+
 '<div class="dd"><button class="ddbtn" id="ddb" aria-expanded="false" aria-controls="ddp"><span class="k">Units</span><span class="v" id="ddv"></span><span class="car" aria-hidden="true">&#9662;</span></button><div class="ddp" id="ddp" hidden><div class="ddtop"><button class="ghost" data-all="1">Select all</button><button class="ghost" data-none="1">Clear</button></div>'+
 DATA.units.map(u=>'<label class="ddi"><input type="checkbox" data-u="'+u.u+'"'+(S.units.includes(u.u)?" checked":"")+'><span class="num">'+u.u+'</span><span>'+esc(u.title)+'</span><span class="wc">'+u.items.length+' words</span>'+dots(unitM(u))+'</label>').join("")+
 '<div class="row" style="margin-top:6px"><button data-ddclose="1">Done</button></div></div></div><p class="sub" id="stat"></p><div id="fb" aria-live="polite"></div><div class="row"><button class="pri" data-go="unit">Start practising</button><button data-go="dict">Word list</button></div>';refreshHome()}
